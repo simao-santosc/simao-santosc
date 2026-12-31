@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" role="img" aria-label="Roadmap. Now: programming. 2027: systems and networks. 2028: cybersecurity. 2029: university.">
+<style>
+text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
+.p{animation:p 7s ease-in-out infinite}
+@keyframes p{0%{transform:translateX(0);opacity:0}10%,85%{opacity:1}100%{transform:translateX(960px);opacity:0}}
+@media (prefers-reduced-motion:reduce){.p{animation:none;opacity:0}}
+</style>
+<rect x=".5" y=".5" width="1199" height="209" rx="12" fill="#0b1017" stroke="#263040"/>
+<path d="M72 66H1128" stroke="#33445a" stroke-width="2"/>
+<path class="p" d="M72 66H168" stroke="#7cc0f5" stroke-width="3" stroke-linecap="round"/>
+<circle cx="72" cy="66" r="10" fill="#5aa9e6"/>
+<g fill="#0b1017" stroke="#6b7f96" stroke-width="2.5"><circle cx="352" cy="66" r="9"/><circle cx="712" cy="66" r="9"/><circle cx="962" cy="66" r="9"/></g>
+<g font-size="22" fill="#9aa7b5"><text x="62" y="118" fill="#7cc0f5">Now</text><text x="342" y="118">2027</text><text x="702" y="118">2028</text><text x="952" y="118">2029</text></g>
+<g font-size="28" font-weight="600" fill="#f0f4f8"><text x="62" y="156">Programming</text><text x="342" y="156">Systems and networks</text><text x="702" y="156">Cybersecurity</text><text x="952" y="156">University</text></g>
+</svg>
