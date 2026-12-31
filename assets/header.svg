@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-label="Simão Santos Carreira. Future computer engineer, focused on cybersecurity.">
+<style>
+text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
+.k{offset-rotate:0deg;animation:k 5s linear infinite}
+.r{transform-box:fill-box;transform-origin:center;animation:r 4s ease-out infinite}
+@keyframes k{0%{offset-distance:0%;opacity:0}12%,88%{opacity:1}100%{offset-distance:100%;opacity:0}}
+@keyframes r{0%{transform:scale(1);opacity:.8}70%,100%{transform:scale(2.6);opacity:0}}
+@media (prefers-reduced-motion:reduce){.k,.r{animation:none;opacity:0}}
+</style>
+<rect x=".5" y=".5" width="1199" height="339" rx="12" fill="#0b1017" stroke="#263040"/>
+<text x="64" y="158" font-size="58" font-weight="600" letter-spacing="-1" fill="#f0f4f8">Simão Santos Carreira</text>
+<text x="66" y="208" font-size="27" fill="#9aa7b5">Future computer engineer, focused on cybersecurity</text>
+<path d="M66 244H122" stroke="#5aa9e6" stroke-width="3"/>
+<g fill="none" stroke="#33445a" stroke-width="1.5"><path d="M790 90L890 170L800 265M890 170L1010 170M1010 170L1090 75M1010 170L1120 200M1010 170L1050 275M790 90L960 60L1090 75M800 265L940 280L1050 275L1120 200M960 60L1010 170M890 170L940 280"/></g>
+<g fill="#7cc0f5">
+<circle class="k" r="4" style="offset-path:path('M790 90L890 170L1010 170L1090 75')"/>
+<circle class="k" r="4" style="offset-path:path('M800 265L890 170L1010 170L1120 200');animation-delay:-1.7s"/>
+<circle class="k" r="4" style="offset-path:path('M1050 275L1010 170L960 60L790 90');animation-delay:-3.3s"/>
+</g>
+<g fill="#0b1017" stroke="#6b7f96" stroke-width="2"><circle cx="790" cy="90" r="7"/><circle cx="800" cy="265" r="7"/><circle cx="890" cy="170" r="9"/><circle cx="960" cy="60" r="6"/><circle cx="940" cy="280" r="6"/><circle cx="1090" cy="75" r="7"/><circle cx="1120" cy="200" r="7"/><circle cx="1050" cy="275" r="7"/></g>
+<circle class="r" cx="1010" cy="170" r="13" fill="none" stroke="#5aa9e6" stroke-width="2"/>
+<circle cx="1010" cy="170" r="13" fill="#5aa9e6"/>
+</svg>
